@@ -245,8 +245,8 @@ importers:
   table:
     dependencies:
       '@babel/runtime':
-        specifier: ^7.28.6
-        version: 7.28.6
+        specifier: ^8.0.0
+        version: 8.1.4
       '@ember/string':
         specifier: ^4.0.1
         version: 4.0.1
@@ -1093,6 +1093,9 @@ packages:
   '@babel/runtime@7.29.7':
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
     engines: {node: '>=6.9.0'}
+
+  '@babel/runtime@8.1.4':
+    resolution: {integrity: sha512-bJicjBos1Jtm3LT39yhIHiG9aI2MSwnUnRdZi/yms/QfJ4Jl53MzwmvZsdn04RwBhi9Re6Ot8vt5QZTThC5vQA==}
 
   '@babel/template@7.29.7':
     resolution: {integrity: sha512-puq+Gf35oI24FeN11LkoUQFqv9uwNeWpxXZi/Ji3rRIoKAzKnxRaZ+Gkj0vKS9ZCiTESfng1N9LyOyXvo+m+Gg==}
@@ -9256,6 +9259,8 @@ snapshots:
 
   '@babel/runtime@7.29.7': {}
 
+  '@babel/runtime@8.1.4': {}
+
   '@babel/template@7.29.7':
     dependencies:
       '@babel/code-frame': 7.29.7
@@ -9722,7 +9727,7 @@ snapshots:
       '@babel/plugin-syntax-typescript': 7.28.6(@babel/core@7.29.6)
       '@babel/plugin-transform-runtime': 7.29.0(@babel/core@7.29.6)
       '@babel/preset-env': 7.29.0(@babel/core@7.29.6)
-      '@babel/runtime': 7.28.6
+      '@babel/runtime': 7.29.7
       '@babel/traverse': 7.29.0
       '@embroider/core': 4.4.3(@glint/template@1.9.0)
       '@embroider/macros': 1.19.7(b1e84a937951e9699b1daf2cc89053a3)
@@ -11318,7 +11323,7 @@ snapshots:
 
   '@universal-ember/table@file:table(5062ea9d4235d28279d28117d0cb8cf1)':
     dependencies:
-      '@babel/runtime': 7.29.7
+      '@babel/runtime': 8.1.4
       '@ember/string': 4.0.1
       '@ember/test-waiters': 4.1.1(b1e84a937951e9699b1daf2cc89053a3)
       '@embroider/addon-shim': 1.10.3
