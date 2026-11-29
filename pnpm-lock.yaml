@@ -246,7 +246,7 @@ importers:
     dependencies:
       '@babel/runtime':
         specifier: ^7.28.6
-        version: 7.28.6
+        version: 7.29.15
       '@ember/string':
         specifier: ^4.0.1
         version: 4.0.1
@@ -1088,6 +1088,14 @@ packages:
 
   '@babel/runtime@7.28.6':
     resolution: {integrity: sha512-05WQkdpL9COIMz4LjTxGpPNCdlpyimKppYNoJ5Di5EUObifl8t4tuLuUBBZEpoLYOmfvIWrsp9fCl0HoPRVTdA==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/runtime@7.29.15':
+    resolution: {integrity: sha512-304gsbbGVmQc+cNGHzwHBlqepYdWLKj3VXCQBGt/EGcV7PUPfKI7kAUNW1FZEOCwlQiLvQjg1JEaAlRQ616h+Q==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/runtime@7.29.16':
+    resolution: {integrity: sha512-LKBjGopxrQE0aFucNL69OyyyF143MOWUULEOftU3oCgyD35Sy84UUpVnt/sNvTb7ZmCyALSt7om+fojlW35zYQ==}
     engines: {node: '>=6.9.0'}
 
   '@babel/runtime@7.29.7':
@@ -9254,6 +9262,10 @@ snapshots:
 
   '@babel/runtime@7.28.6': {}
 
+  '@babel/runtime@7.29.15': {}
+
+  '@babel/runtime@7.29.16': {}
+
   '@babel/runtime@7.29.7': {}
 
   '@babel/template@7.29.7':
@@ -9722,7 +9734,7 @@ snapshots:
       '@babel/plugin-syntax-typescript': 7.28.6(@babel/core@7.29.6)
       '@babel/plugin-transform-runtime': 7.29.0(@babel/core@7.29.6)
       '@babel/preset-env': 7.29.0(@babel/core@7.29.6)
-      '@babel/runtime': 7.28.6
+      '@babel/runtime': 7.29.16
       '@babel/traverse': 7.29.0
       '@embroider/core': 4.4.3(@glint/template@1.9.0)
       '@embroider/macros': 1.19.7(b1e84a937951e9699b1daf2cc89053a3)
@@ -13321,7 +13333,7 @@ snapshots:
 
   ember-primitives@0.46.0(390e7a48e8b13e8b01f97722f49e22c8):
     dependencies:
-      '@babel/runtime': 7.29.7
+      '@babel/runtime': 7.29.16
       '@ember/test-waiters': 4.1.1(b1e84a937951e9699b1daf2cc89053a3)
       '@embroider/addon-shim': 1.10.2
       '@embroider/macros': 1.20.1(b1e84a937951e9699b1daf2cc89053a3)
@@ -13347,7 +13359,7 @@ snapshots:
 
   ember-primitives@0.51.0(2deac8d0b6b53245ea2aef43c5c8063e):
     dependencies:
-      '@babel/runtime': 7.29.7
+      '@babel/runtime': 7.29.16
       '@ember/test-waiters': 4.1.1(b1e84a937951e9699b1daf2cc89053a3)
       '@embroider/addon-shim': 1.11.0
       '@embroider/macros': 1.20.1(6981406cb46cb4e376d432007157f8ed)
@@ -13373,7 +13385,7 @@ snapshots:
 
   ember-primitives@0.51.0(390e7a48e8b13e8b01f97722f49e22c8):
     dependencies:
-      '@babel/runtime': 7.29.7
+      '@babel/runtime': 7.29.16
       '@ember/test-waiters': 4.1.1(b1e84a937951e9699b1daf2cc89053a3)
       '@embroider/addon-shim': 1.11.0
       '@embroider/macros': 1.20.1(b1e84a937951e9699b1daf2cc89053a3)
