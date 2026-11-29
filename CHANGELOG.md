@@ -1,5 +1,10 @@
 # Changelog
 
+
+
+
+
+
 ## Release (2026-11-01)
 
 * @universal-ember/table 4.1.1 (patch)
