@@ -88,6 +88,13 @@ ember install @universal-ember/table
 		</tr>
 		<tr>
             <td align="center">
+                <a href="https://github.com/NullVoxPopuli-ai-agent">
+                    <img src="https://avatars.githubusercontent.com/u/268630448?v=4" width="100;" alt="NullVoxPopuli-ai-agent"/>
+                    <br />
+                    <sub><b>@NullVoxPopuli's reduced-access machine account for AI usage</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/semantic-release-bot">
                     <img src="https://avatars.githubusercontent.com/u/32174276?v=4" width="100;" alt="semantic-release-bot"/>
                     <br />
