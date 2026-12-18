@@ -115,21 +115,18 @@ jobs:
       contents: read
       deployments: write
     outputs:
-      docsUrl: ${{ steps.deploy.outputs.url }}
+      docsUrl: ${{ steps.deploy.outputs.deployment-url }}
     steps:
       - uses: actions/download-artifact@v8
         with:
           name: deploy-prep-dist
           path: ./docs-app/dist
       - id: deploy
-        uses: cloudflare/pages-action@v1.5.0
+        uses: cloudflare/wrangler-action@v4
         with:
-          branch: ${{ github.event.workflow_run.head_branch }}
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: ue-table
-          directory: ./docs-app/dist
-          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: pages deploy ./docs-app/dist --project-name=ue-table --branch=${{ github.event.workflow_run.head_branch }}
 
   PostComment:
     name: Post Preview URL as comment to PR
