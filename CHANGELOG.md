@@ -2,6 +2,17 @@
 
 ## Release (2026-12-18)
 
+
+
+#### :house: Internal
+* [#223](https://github.com/universal-ember/table/pull/223) Deploy docs from a job without a checkout ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+* [#221](https://github.com/universal-ember/table/pull/221) Deploy docs with cloudflare/wrangler-action ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 1
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+## Release (2026-12-18)
+
 * @universal-ember/table 4.1.2 (patch)
 
 #### :bug: Bug Fix
