@@ -178,10 +178,8 @@ jobs:
       - run: pnpm build:prod
         working-directory: docs-app
       - name: Publish ${{ matrix.app.id }}
-        uses: cloudflare/pages-action@v1.5.0
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: ${{ matrix.app.cloudflareName }}
-          directory: ${{ matrix.app.path }}
-          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: pages deploy ${{ matrix.app.path }} --project-name=${{ matrix.app.cloudflareName }}
