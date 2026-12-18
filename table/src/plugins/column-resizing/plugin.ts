@@ -1,6 +1,7 @@
 import { cached, tracked } from '@glimmer/tracking';
 import { assert } from '@ember/debug';
 import { isDestroyed, isDestroying } from '@ember/destroyable';
+import { buildWaiter } from '@ember/test-waiters';
 
 import { preferences } from '../../plugins/index.ts';
 
@@ -526,6 +527,8 @@ function resizeObserver(element: HTMLElement, table: Table) {
 
 const CACHE = new WeakMap<HTMLElement, ResizeObserver>();
 
+const waiter = buildWaiter('ColumnResizing#resizeObserver');
+
 /**
  * This is technically "inefficient" as you don't want too many resize
  * observers on a page, but tables are so big, that I don't see too many use cases
@@ -537,13 +540,24 @@ function getObserver(element: HTMLElement, table: Table): ResizeObserver {
   if (existing) return existing;
 
   existing = new ResizeObserver((entries: ResizeObserverEntry[]) => {
-    if (isDestroyed(table) || isDestroying(table)) {
-      return;
-    }
+    /**
+     * New column widths can change the height of the container.
+     * If the size of an observed element changes in this callback, the browser reports
+     * "ResizeObserver loop completed with undelivered notifications" as an error.
+     */
+    const token = waiter.beginAsync();
 
-    for (const entry of entries) {
-      meta.forTable(table, ColumnResizing).onTableResize(entry);
-    }
+    requestAnimationFrame(() => {
+      waiter.endAsync(token);
+
+      if (isDestroyed(table) || isDestroying(table)) {
+        return;
+      }
+
+      for (const entry of entries) {
+        meta.forTable(table, ColumnResizing).onTableResize(entry);
+      }
+    });
   });
 
   return existing;
