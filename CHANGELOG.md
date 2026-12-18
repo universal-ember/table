@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-12-18)
+
+* @universal-ember/table 4.1.2 (patch)
+
+#### :bug: Bug Fix
+* `@universal-ember/table`
+  * [#220](https://github.com/universal-ember/table/pull/220) Change column widths in the next frame after a container resize ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 1
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
 ## Release (2026-11-01)
 
 * @universal-ember/table 4.1.1 (patch)
