@@ -253,9 +253,6 @@ importers:
       '@embroider/addon-shim':
         specifier: ^1.10.2
         version: 1.10.2
-      '@embroider/macros':
-        specifier: ^1.19.7
-        version: 1.20.1(b1e84a937951e9699b1daf2cc89053a3)
       ember-modifier:
         specifier: ^4.3.0
         version: 4.3.0(@babel/core@7.29.6)
@@ -296,6 +293,9 @@ importers:
       '@embroider/addon-dev':
         specifier: ^8.3.0
         version: 8.3.0(@glint/template@1.9.0)(rollup@4.59.0)
+      '@embroider/macros':
+        specifier: ^1.19.7
+        version: 1.20.1(b1e84a937951e9699b1daf2cc89053a3)
       '@glimmer/component':
         specifier: ^2.0.0
         version: 2.0.0
@@ -11323,7 +11323,6 @@ snapshots:
       '@ember/string': 4.0.1
       '@ember/test-waiters': 4.1.1(b1e84a937951e9699b1daf2cc89053a3)
       '@embroider/addon-shim': 1.10.3
-      '@embroider/macros': 1.20.1(b1e84a937951e9699b1daf2cc89053a3)
       '@glint/template': 1.9.0
       ember-modifier: 4.3.0(@babel/core@7.29.6)
       ember-source: 6.11.0(@glimmer/component@2.0.0)(rsvp@4.8.5)
