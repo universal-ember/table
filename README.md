@@ -109,6 +109,13 @@ ember install @universal-ember/table
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/claude">
+                    <img src="https://avatars.githubusercontent.com/u/81847?v=4" width="100;" alt="claude"/>
+                    <br />
+                    <sub><b>Claude</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/jayden-leuciuc">
                     <img src="https://avatars.githubusercontent.com/u/68298467?v=4" width="100;" alt="jayden-leuciuc"/>
                     <br />
@@ -122,6 +129,8 @@ ember install @universal-ember/table
                     <sub><b>Michal Bryxí</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/ember-tomster">
                     <img src="https://avatars.githubusercontent.com/u/17934356?v=4" width="100;" alt="ember-tomster"/>
