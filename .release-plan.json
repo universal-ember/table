@@ -2,8 +2,8 @@
   "solution": {
     "@universal-ember/table": {
       "impact": "patch",
-      "oldVersion": "4.1.1",
-      "newVersion": "4.1.2",
+      "oldVersion": "4.1.2",
+      "newVersion": "4.1.3",
       "tagName": "latest",
       "constraints": [
         {
@@ -14,5 +14,5 @@
       "pkgJSONPath": "./table/package.json"
     }
   },
-  "description": "## Release (2026-12-18)\n\n* @universal-ember/table 4.1.2 (patch)\n\n#### :bug: Bug Fix\n* `@universal-ember/table`\n  * [#220](https://github.com/universal-ember/table/pull/220) Change column widths in the next frame after a container resize ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n\n#### Committers: 1\n- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n"
+  "description": "## Release (2026-12-24)\n\n* @universal-ember/table 4.1.3 (patch)\n\n#### :bug: Bug Fix\n* `@universal-ember/table`\n  * [#225](https://github.com/universal-ember/table/pull/225) Move @embroider/macros to devDependencies ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n\n#### :memo: Documentation\n* [#224](https://github.com/universal-ember/table/pull/224) docs(contributor): contributors readme action update ([@github-actions[bot]](https://github.com/apps/github-actions))\n\n#### :house: Internal\n* [#223](https://github.com/universal-ember/table/pull/223) Deploy docs from a job without a checkout ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n* [#221](https://github.com/universal-ember/table/pull/221) Deploy docs with cloudflare/wrangler-action ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n\n#### Committers: 2\n- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n- GitHub Actions [Bot] ([@github-actions](https://github.com/apps/github-actions))\n"
 }
