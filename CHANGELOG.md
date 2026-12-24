@@ -1,5 +1,24 @@
 # Changelog
 
+## Release (2026-12-24)
+
+* @universal-ember/table 4.1.3 (patch)
+
+#### :bug: Bug Fix
+* `@universal-ember/table`
+  * [#225](https://github.com/universal-ember/table/pull/225) Move @embroider/macros to devDependencies ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### :memo: Documentation
+* [#224](https://github.com/universal-ember/table/pull/224) docs(contributor): contributors readme action update ([@github-actions[bot]](https://github.com/apps/github-actions))
+
+#### :house: Internal
+* [#223](https://github.com/universal-ember/table/pull/223) Deploy docs from a job without a checkout ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+* [#221](https://github.com/universal-ember/table/pull/221) Deploy docs with cloudflare/wrangler-action ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 2
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+- GitHub Actions [Bot] ([@github-actions](https://github.com/apps/github-actions))
+
 ## Release (2026-12-18)
 
 * @universal-ember/table 4.1.2 (patch)
